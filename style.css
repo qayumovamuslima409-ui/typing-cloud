@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(180deg, #4facfe 0%, #00f2fe 100%);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  color: #1e272e;
+}
+
+.hud {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(6px);
+}
+
+.hud h1 {
+  font-size: 1.6rem;
+  color: #ffffff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.stats {
+  display: flex;
+  gap: 25px;
+  font-size: 1.2rem;
+  background: #ffffff;
+  padding: 8px 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.sky {
+  position: relative;
+  flex: 1;
+  width: 100%;
+  overflow: hidden;
+}
+
+.cloud {
+  position: absolute;
+  background: #ffffff;
+  padding: 14px 26px;
+  border-radius: 50px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #2f3640;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+  white-space: nowrap;
+  user-select: none;
+  transition: transform 0.1s;
+}
+
+.cloud::before,
+.cloud::after {
+  content: '';
+  position: absolute;
+  background: #ffffff;
+  border-radius: 50%;
+  z-index: -1;
+}
+
+.cloud::before {
+  width: 45px;
+  height: 45px;
+  top: -20px;
+  left: 18px;
+}
+
+.cloud::after {
+  width: 35px;
+  height: 35px;
+  top: -14px;
+  right: 20px;
+}
+
+.cloud.active {
+  background: #ffeaa7;
+  transform: scale(1.06);
+}
+
+.cloud.active::before,
+.cloud.active::after {
+  background: #ffeaa7;
+}
+
+.matched-part {
+  color: #00b894;
+}
+
+.controls {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+#word-input {
+  width: 100%;
+  max-width: 420px;
+  padding: 14px 20px;
+  font-size: 1.3rem;
+  border: none;
+  border-radius: 30px;
+  outline: none;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 32, 39, 0.65);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  z-index: 10;
+}
+
+.overlay.hidden {
+  display: none;
+}
+
+.overlay h2 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.overlay p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  max-width: 450px;
+}
+
+#start-btn {
+  padding: 14px 32px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 25px;
+  background: #00b894;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#start-btn:hover {
+  background: #00cec9;
+}

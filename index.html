@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Typing Cloud</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="hud">
+    <h1>☁️ Typing Cloud</h1>
+    <div class="stats">
+      <span>Очки: <strong id="score">0</strong></span>
+      <span>Жизни: <strong id="lives">5</strong></span>
+    </div>
+  </header>
+
+  <main class="sky" id="sky">
+    <div class="overlay" id="overlay">
+      <h2 id="overlay-title">Готовы печатать?</h2>
+      <p id="overlay-text">Печатайте слова на облаках, пока они не улетели за правый край экрана!</p>
+      <button id="start-btn" type="button">Начать игру</button>
+    </div>
+  </main>
+
+  <footer class="controls">
+    <input
+      type="text"
+      id="word-input"
+      placeholder="Введите слово..."
+      autocomplete="off"
+      disabled
+    />
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
